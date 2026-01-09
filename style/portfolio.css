@@ -40,9 +40,65 @@ nav .menu a{
 .btn{
     background-color: #30b868;
     border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 16px;
+    color: white;
+    font-size: 600;
+}
+
+#banner{
+    width: 1600px;
+    height: 674px;
+    background: url(../images/hero-bg.png);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 70px 120px 134px 120px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.btn2{
+    /* background-color: #30b868; */
+    border: none;
     padding: 12.5px 16px ;
     border-radius: 4px;
     font-size: 16px;
     color: white;
     font-size: 600;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 16px 12px;
+    cursor: pointer;
+
+    
+}
+
+.btn3{
+    width: 229px;
+    height: 35px;
+    background-color: white;
+    color: green;
+    font-size: 183px 19px;
+    border-radius: 1000px;
+    padding: 8px 12px;
+    border: none;
+}
+
+
+.btn-group{
+    display: flex;
+    gap: 16px;
+}
+
+
+
+.btn-color2{
+    color: #30b868;
 }
