@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header{
+    padding-top: 16px;
+}
+
+
+nav{
+    width: 73%;
+    max-width: 1168px;
+    margin: 0 auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+
+}
+
+
+
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+}
+
+nav .menu a{
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+}
+
+
+.btn{
+    background-color: #30b868;
+    border: none;
+    padding: 12.5px 16px ;
+    border-radius: 4px;
+    font-size: 16px;
+    color: white;
+    font-size: 600;
+}
